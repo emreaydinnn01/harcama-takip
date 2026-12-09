@@ -3,6 +3,14 @@
   "private": false,
   "version": "1.0.0",
   "description": "Local-first personal finance & monthly expense dashboard with PDF/Excel/CSV statement import, hybrid OCR (local Tesseract.js + optional Gemini Vision), installments, subscriptions, and investment advisor.",
+  "homepage": "https://github.com/emreaydinnn01/harcama-takip#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emreaydinnn01/harcama-takip.git"
+  },
+  "bugs": {
+    "url": "https://github.com/emreaydinnn01/harcama-takip/issues"
+  },
   "license": "MIT",
   "type": "module",
   "keywords": [

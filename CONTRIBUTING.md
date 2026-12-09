@@ -5,7 +5,7 @@
 ## Geliştirme Ortamı
 
 ```bash
-git clone https://github.com/OWNER/harcama-takip.git
+git clone https://github.com/emreaydinnn01/harcama-takip.git
 cd harcama-takip
 npm install
 npm run dev

@@ -1,6 +1,6 @@
 # Harcama Takip — Local-First Kişisel Finans & Aylık Bütçe Defteri
 
-[![CI](https://github.com/OWNER/harcama-takip/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/harcama-takip/actions/workflows/ci.yml)
+[![CI](https://github.com/emreaydinnn01/harcama-takip/actions/workflows/ci.yml/badge.svg)](https://github.com/emreaydinnn01/harcama-takip/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18-61dafb.svg)](https://react.dev/)
@@ -34,7 +34,7 @@ Aylık harcamalarını, sabit aboneliklerini, taksitli alışverişlerini ve nak
 
 ```bash
 # 1. Depoyu klonla
-git clone https://github.com/OWNER/harcama-takip.git
+git clone https://github.com/emreaydinnn01/harcama-takip.git
 cd harcama-takip
 
 # 2. Bağımlılıkları kur
